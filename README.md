@@ -122,3 +122,7 @@ npm run start   # démarrer en production
 ## Licence
 
 Projet démo / fictif, usage libre pour prototypage et portfolio.
+
+.
+
+
